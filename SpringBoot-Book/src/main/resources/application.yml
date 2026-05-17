@@ -1,0 +1,33 @@
+server:
+  port: 9090
+  servlet:
+    context-path: /
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/bookstore
+    username: root
+    password: 123456
+
+logging:
+  level:
+    # 替换为你的 Mapper 包路径（如 Application.Mapper）
+    Application.Mapper: debug
+
+# 支付宝支付配置
+alipay:
+  #APPID号
+  appId: 9021000150621393
+  #应用私钥
+  appPrivateKey: MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCy1/R8BT+QRL1MLc3AjGmg+2C1ZsDLNT2PtzfLzbFeXdoRFmOfryx8Z9JVZrfzxJuUcacjGFg2h+vhXtsaIHIB72vloZZV5/moDhGBFZg0cFVYwY1p/b+C/DoJCqlWn0RA6ZXedV4ejHODy/ZNBRX9pysOAvmHn2DmVlYM/ch78DM0lAElYD8t+fKTDuW8E0l7jekKM00wZsgfOeI0Zrw2QDtOhzzNIRy2BlVCLhdUwQP4pZBsBCzxcw5WxJvn2DtS2BNE9TglZZP37/6XVjmM8EE+p5+ctLqXGyyXI0LE9DQa5KUR569wK+O4uHVWagAFq0uoEjufzo1RRU/eK/OTAgMBAAECggEACST/rEO8b00EfNuutJS5ZfDUjhH1864COtH8eWBIHHIiD1OcvnJ/jNDmMVWyPDWmWt3A1QuOnyMuDXUDMP/NtImgc7pibHwTCOPHQ1luUegYhRRIfc3qt/DbqtCvve0g2UzYS+qmaFt4IJoSOvfymuisS+gdCDE/DCgH+FwVnzif//KijqahnoCwGWFyxqmOKzekfZNsKwlyucbVS9VpSSx3Gu7DQDX+y7FI4bkPtF0RUFHlV5psPyFdZRMvNp4oIrI0tYnXEFkoi1DRhiEb1HR2kt5/esq7M/FWk6mmJbiPYmBJl10UEkRpKxqY1CDcoj5AwmKpVCKKp9vUekfGmQKBgQDo0uzzMNWziiZ/tu0nYVcEBUrlsr/fFdrACEEMOxQZ1QcMQUCTei8FtGu+MqeV2SKvew+wQz7Q5D6lMXc2o9QYo+bZIyGG7fkz/vZiOv6UIdSxu5Hq5SO2oLSFY8JA0Fc8oHsCevhAmM+e0MAcwafGM9LHkCLP/3F/5EjHDcVDbQKBgQDEpXFi9g4ANWldxQTHIaSaDHgNtvOQckckL5rdQcSHv+VbaDI/+iffG+CtSoG8lIpqYuhU7eNk8pKQ1msXW5gOJPJXkFQkjwgTio5w0coqYRPXrhb6XgPqA1jJMkrKinJA+aK0apMw28EnYNhXdMXVqF8zS4vSsu/56hWkiXyy/wKBgGoHlO1zsf7fzYSgNASZKd2k42UUMJlSBJsrpyQAy7iv8VO9a8E+BagdcGvf+b4ectNjwdNN7I+JQpZMnrP9jBvkmL8OZrhiK/loBaDaqRGhDpIaj+tfixIiwdN1iQOnXfM4Sozon6IbdYIoIzV1ZAi5lSZZF+GNvYy21AYC2XFJAoGBALoEsvTlQ6tI20p7tCBXH+klwG9g0Jiksc12Ru3kZ+/uRB2qvFYu4oa4TVpAL+ffL+yhcZvdiQ0WNjVSz+1BlN5UbvcMLbyDnSU3HbV1juN1/5o4Mb5XLyawUc3JiFx+iMQUIai/ZEuEpfwFLcHVUcviQWQ5o6QF5uKnYB/MeyyrAoGAWaBI9b6+nITddLBmGZirFnTyfG2cak87GLDPxFrG+wEvW7i3sXnRbn9ZtY91sAnoaf4BQmXyYE7duZd1gTsCxwxGk8bU6tw12TaJNjHskvEBzfQrqziHTpDDlYtCi55NB7Lt0/f5rAWnXbc9Yfoa+y4F7C+JzFdu8yaYMal5gNA=
+  #支付宝公钥
+  alipayPublicKey: MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtCrZthrO1oeJ4jV+GqVJHk9iWrkPpLIhEbaE0nxlNptKItq5BTLc6+USGpLkGtl2BDX3COpFoVhP/uIv2WESJ7PhTpK7tHLYoUqWHpSj75qC8s+CvtVKhr5xI9YkK6cjVorr+Qtht4Di2WyNm93aSdIPpCA2EheaXRFrlc65FeMqW/kF2GlFRsUHlI1lxaX5SeLTaHcuk9Bihu8K4vf5FrYvixYj7vLVQm8gKPu0lAwn1VsPcAKzRj+zC7AFkSxdeqSRKyZDPYpaweS77NHHc0x10AnOIgDuVo2vq+c/qsCs+z3SF8z8TdoqTCVbe3NqU2des6Op2lVkA3T3rzkbVQIDAQAB
+  #公网地址
+  notifyUrl: http://p8abe6bf.natappfree.cc/alipay/notify
+
+#email:
+#  user: 1319610005@qq.com
+#  code:
+#  host: smtp.qq.com
+#  auth: true
